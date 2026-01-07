@@ -1,5 +1,5 @@
 # Hello, I'm KOUSHIK BODLA
-<a href="https://linkedin.com"><img src="https://www.linkedin.com/in/koushik-bodla/" /></a>
+<a href="https://www.linkedin.com/in/koushik-bodla/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 [Brief Introduction - Remove this afterwards]
 
